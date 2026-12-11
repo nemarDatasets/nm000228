@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Nieuwland et al. 2018: Multi-site N400 Replication Study",
-  "description": "A large-scale (N=356) multi-laboratory EEG replication of DeLong, Urbach & Kutas (2005) testing whether readers pre-activate the phonological form of upcoming nouns during sentence comprehension. Nine UK laboratories recorded EEG while participants read sentences word-by-word containing indefinite articles (a/an) preceding expected or unexpected nouns. The dataset includes raw recordings from multiple EEG systems, enriched event annotations with cloze and plausibility metadata, and a control grammaticality experiment.",
-  "methods_description": "Participants read sentences via rapid serial visual presentation (200 ms word, 300 ms blank) with 80 replication and 80 control sentences in two counter-balanced lists, plus comprehension questions on a subset of trials. EEG was recorded at nine laboratories using BioSemi, BrainVision, and Neuroscan systems with 32 to 128 channels at 250 to 2048 Hz. Raw data are unfiltered and unresampled.",
+  "description": "Large-scale, multi-laboratory EEG replication (N=356) of DeLong, Urbach & Kutas (2005), testing whether readers pre-activate the phonological form of upcoming nouns during sentence comprehension. Nine UK laboratories recorded EEG while participants read sentences word by word (RSVP) containing indefinite articles (a/an) preceding expected or unexpected nouns. The data include a control grammaticality experiment and event annotations enriched with stimulus metadata such as cloze probability and plausibility.",
+  "methods_description": "Participants read sentences in RSVP format (200 ms word duration, 300 ms blank) containing 80 DeLong replication sentences and 80 control sentences, in two counterbalanced lists. Comprehension questions were asked on a subset of trials. EEG was recorded at nine labs using BioSemi BDF, BrainVision, and Neuroscan CNT systems with 32 to 128 channels at sampling rates of 250 to 2048 Hz. Raw data are unfiltered and unresampled.",
   "license": "CC-BY 4.0",
   "dataset_type": "raw",
   "authors": {
@@ -83,19 +83,19 @@
       "term": "N400"
     },
     {
-      "term": "language comprehension"
+      "term": "prediction"
     },
     {
-      "term": "prediction"
+      "term": "language comprehension"
     },
     {
       "term": "replication"
     },
     {
-      "term": "event-related potentials"
+      "term": "sentence reading"
     },
     {
-      "term": "sentence reading"
+      "term": "event-related potentials"
     }
   ],
   "related_identifiers": [
@@ -136,7 +136,7 @@
       "funder_name": "Economic and Social Research Council (ESRC)"
     },
     {
-      "funder_name": "Netherlands Organization for Scientific Research (NWO)",
+      "funder_name": "The Netherlands Organization for Scientific Research (NWO)",
       "award_number": "275-89-021",
       "award_title": "Veni grant"
     }
