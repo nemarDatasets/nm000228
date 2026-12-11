@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Nieuwland et al. 2018: Multi-site N400 Replication Study",
-  "description": "A large-scale (N=356) multi-laboratory EEG replication of DeLong, Urbach & Kutas (2005), testing whether readers pre-activate the phonological form of upcoming nouns during sentence comprehension. Participants at nine UK laboratories read sentences word-by-word in which the indefinite articles a/an preceded highly expected or unexpected nouns. Reliable N400 effects were found on target nouns but not on the preceding articles, which challenges strong accounts of probabilistic prediction. Events are enriched with stimulus metadata such as cloze probability and plausibility.",
-  "methods_description": "EEG was recorded at nine UK laboratories using BioSemi BDF, BrainVision and Neuroscan CNT systems (32 to 128 channels, 250 to 2048 Hz). Participants read sentences by RSVP (200 ms word, 300 ms blank) with 80 DeLong replication sentences and 80 control sentences, using two counterbalanced stimulus lists. Comprehension questions were asked on a subset of trials. The raw data are unfiltered and unresampled. The study followed a pre-registered protocol.",
+  "description": "A large-scale (N=356) multi-laboratory EEG replication of DeLong, Urbach & Kutas (2005) testing whether readers pre-activate the phonological form of upcoming nouns during sentence comprehension. Nine UK laboratories recorded EEG while participants read sentences word-by-word containing indefinite articles (a/an) preceding expected or unexpected nouns. The dataset includes raw recordings from multiple EEG systems, enriched event annotations with cloze and plausibility metadata, and a control grammaticality experiment.",
+  "methods_description": "Participants read sentences via rapid serial visual presentation (200 ms word, 300 ms blank) with 80 replication and 80 control sentences in two counter-balanced lists, plus comprehension questions on a subset of trials. EEG was recorded at nine laboratories using BioSemi, BrainVision, and Neuroscan systems with 32 to 128 channels at 250 to 2048 Hz. Raw data are unfiltered and unresampled.",
   "license": "CC-BY 4.0",
   "dataset_type": "raw",
   "authors": {
@@ -95,9 +95,7 @@
       "term": "event-related potentials"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "sentence reading"
     }
   ],
   "related_identifiers": [
@@ -135,10 +133,10 @@
       "funder_name": "Economic and Social Research Council (ESRC) grants"
     },
     {
-      "funder_name": "Economic and Social Research Council"
+      "funder_name": "Economic and Social Research Council (ESRC)"
     },
     {
-      "funder_name": "Netherlands Organisation for Scientific Research",
+      "funder_name": "Netherlands Organization for Scientific Research (NWO)",
       "award_number": "275-89-021",
       "award_title": "Veni grant"
     }
@@ -162,5 +160,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "239bff7773d659b4a1aeb8e4d0c5bf1e1fcd8d631bdf9f8059a633dbac7ebade"
+  "source_hash": "b3464116184d8830575a437da3aa8218cfa7b2944ce48f4e1e8bcbb67ddd4b66"
 }
